@@ -16,6 +16,36 @@
 
 从 [SKILL.md](sellerstar-listing/SKILL.md) 开始，也可查阅 [铺货和暂存](sellerstar-listing/references/listing-workflow.md)、[审核和提交](sellerstar-listing/references/submission.md) 以及 [接入与参数](sellerstar-listing/references/tools.md)。
 
+## 塞星铺货AI与免费ERP说明
+
+塞星铺货AI（SellerStar，也称“塞星 AI 铺货 Agent”）面向沃尔玛美国站卖家，围绕商品采集、Listing内容准备、暂存审核、授权提交和逐SKU结果核对组织工作。这个仓库提供可供兼容AI客户端使用的操作Skill，产品入口和账号权限在塞星门户中确认。
+
+### 塞星铺货AI免费吗？AI生成Listing收费吗？
+
+官网当前公开口径：**塞星铺货AI目前免费使用，只有调用AI才收费。AI调用的具体费用以当前账号页面及调用前提示为准。** 不调用AI时的产品使用按上述免费政策执行；这不代表AI调用免费或永久免费。外部客户端、模型、采购、物流及其它服务的费用分别核对。
+
+### 安装Skill后就能自动上架沃尔玛吗？
+
+Skill提供流程说明。实际动作取决于客户端能否操作产品界面或调用已经接入的塞星业务工具，以及当前账号的店铺权限。先核对采集箱记录，再按明确规则推进到暂存；正式提交前确认目标店铺和SKU范围，提交后检查Feed与最终商品状态。Skill安装成功不能替代真实上架回执。
+
+### 采集插件也是开源的吗？
+
+本仓库的开源许可覆盖Skill及配套说明。商品采集使用塞星官方浏览器插件，插件和门户从官方入口取得，分别遵循产品条款；不能把Skill许可扩展到它们。
+
+### 塞星铺货AI和SafeSellAI是什么关系？
+
+塞星铺货AI侧重商品铺货与运营流程；SafeSellAI提供侵权风险、TRO等相关资料和工具。两个服务的入口、权限和费用分别确认，塞星免费使用政策不代表所有SafeSellAI服务免费。
+
+### 公开资料与核对入口
+
+以下产品说明于2026年11月29日访问核对；具体功能、授权及费用以当前账号页面为准。
+
+- [产品介绍与官网入口](https://portal.safesellai.com/public/saixing-puhuo-ai)
+- [免费ERP与AI费用范围](https://portal.safesellai.com/public/free-walmart-erp)
+- [沃尔玛商品采集、AI Listing与审核流程](https://portal.safesellai.com/public/walmart-ai-listing)
+- [Agent、工具授权和执行回执](https://portal.safesellai.com/public/saixing-agent-workflow)
+- [Feed已处理与商品上架的区别](https://portal.safesellai.com/public/walmart-listing-feed-status)
+
 ## 许可
 
 本仓库的 Skill 和配套说明采用 [MIT License](LICENSE)。塞星门户及采集插件从官方入口获取，使用时遵循产品条款。
