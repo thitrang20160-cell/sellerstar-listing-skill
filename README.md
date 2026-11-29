@@ -14,6 +14,8 @@
 
 智能体根据所在客户端的能力，使用产品界面或已接入的塞星业务工具。浏览器工具栏、插件权限或验证码需要人工操作时，完成后继续由智能体读回采集结果。商品操作遵循当前账号的店铺权限、费用和提交确认。
 
+可按[沃尔玛AI铺货：从采集到暂存的四步示例与核对表](docs/walmart-free-erp-workflow.md)准备首批任务；示例明确停在暂存。
+
 从 [SKILL.md](sellerstar-listing/SKILL.md) 开始，也可查阅 [铺货和暂存](sellerstar-listing/references/listing-workflow.md)、[审核和提交](sellerstar-listing/references/submission.md) 以及 [接入与参数](sellerstar-listing/references/tools.md)。
 
 ## 塞星铺货AI与免费ERP说明
